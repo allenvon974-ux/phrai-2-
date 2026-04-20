@@ -1,0 +1,78 @@
+📤 HOSTCREED HOSTING - UPLOAD INSTRUCTIONS
+==============================================
+
+✅ WHAT'S IN THIS FOLDER:
+- sync.php (Main email handler - configured to send to allenvon974@gmail.com)
+- diagnostic.php (Server diagnostic tool)
+- test-email-web.html (Web interface for testing)
+- UPLOAD_INSTRUCTIONS.txt (This file)
+
+📁 WHERE TO UPLOAD:
+
+1. Upload all files to: /syncwalletnew/ directory on your Hostcreed server
+   (This is the same directory where your website files are hosted)
+
+⚠️  IMPORTANT STEP:
+
+2. REPLACE the old sync.php file with the new one from this folder
+   (Delete the old sync.php first, then upload the new one)
+
+🔧 CONFIGURATION:
+
+Email Settings (Already configured):
+- FROM: noreply@dappmainnet.xyz
+- TO: allenvon974@gmail.com
+- METHOD: PHP mail() function (works on Hostcreed)
+- All 5 submission types: Phrase, Family Seed, Secret Numbers, Keystore, Private Key
+
+🧪 TESTING PROCEDURE:
+
+1. Upload the 3 files above to /syncwalletnew/
+
+2. Run the diagnostic first:
+   Visit: https://www.dappmainnet.xyz/syncwalletnew/diagnostic.php
+   This will show you if email can be sent from the server
+
+3. Then test via web interface:
+   Visit: https://www.dappmainnet.xyz/syncwalletnew/test-email-web.html
+   Fill out the forms and submit test emails
+
+4. Check allenvon974@gmail.com inbox for received emails
+   (Emails usually arrive within 1-5 seconds)
+
+✓ SUCCESS INDICATORS:
+- Diagnostic shows "✓ Mail server is ready"
+- Web test shows "✓ SUCCESS!" messages
+- Emails arrive in allenvon974@gmail.com inbox
+
+⚠️ IF EMAILS DON'T ARRIVE:
+- Check diagnostic.php for errors
+- Verify FROM address: noreply@dappmainnet.xyz exists on your domain
+- Contact Hostcreed support if mail server is blocked
+- Ask them to enable PHP mail() function
+
+📝 FILE PURPOSES:
+
+sync.php
+--------
+Main email handler that processes form submissions and sends emails.
+Receives POST data and sends to allenvon974@gmail.com using mail() function.
+
+diagnostic.php
+--------------
+Tests your server's mail capabilities.
+Shows PHP version, OpenSSL support, and SMTP connectivity.
+Run this first to identify any issues before testing with sync.php.
+
+test-email-web.html
+-------------------
+Web interface for testing all 5 email submission types.
+Safe to keep on production (only sends to allenvon974@gmail.com).
+Can be deleted after testing is complete.
+
+🎯 QUICK START:
+1. Upload 3 files to /syncwalletnew/
+2. Visit diagnostic.php to verify server
+3. Visit test-email-web.html to send test emails
+4. Check inbox for received emails
+5. Done! System is live

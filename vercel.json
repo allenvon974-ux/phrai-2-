@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "functions": {
+    "api/submit.js": {
+      "maxDuration": 30,
+      "memory": 512
+    }
+  },
+  "env": [
+    "SMTP_HOST",
+    "SMTP_PORT",
+    "SMTP_SECURE",
+    "SMTP_USER",
+    "SMTP_PASS",
+    "EMAIL_FROM",
+    "EMAIL_FROM_NAME",
+    "EMAIL_TO",
+    "EMAIL_REPLY_TO",
+    "ALLOWED_ORIGINS"
+  ]
+}
